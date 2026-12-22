@@ -1,0 +1,6 @@
+{
+  "name": "peaker-soft",
+  "description": "Peaker Soft Claude eklentileri",
+  "owner": { "name": "Peaker Soft" },
+  "plugins": [ { "name": "peaker-muhasebe-yazar-kasa-fis-okuma", "source": "./" } ]
+}

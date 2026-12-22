@@ -1,0 +1,9 @@
+{
+  "name": "peaker-muhasebe-yazar-kasa-fis-okuma",
+  "displayName": "Peaker Muhasebe Yazar Kasa Fişi Okuma",
+  "version": "1.0.0",
+  "description": "Taranmış yazar kasa fişi ve fatura PDF'lerini okuyup KDV oranına göre satırlara ayırır, muhasebe için Türkçe CSV üretir.",
+  "author": { "name": "Peaker Soft" },
+  "license": "MIT",
+  "keywords": ["muhasebe", "yazar kasa fişi", "fiş okuma", "fatura", "kdv", "csv", "mali müşavir"]
+}
